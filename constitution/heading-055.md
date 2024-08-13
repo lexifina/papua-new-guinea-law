@@ -1,1 +1,1 @@
-# Subdivision C. - The Supreme Court of Justice.
+# Subdivision C. - The Higher Courts of Justice.

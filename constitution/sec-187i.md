@@ -1,0 +1,3 @@
+# 187I. LOCAL AND VILLAGE GOVERNMENTS.
+(1) Until an Organic Law makes provision for government at the local level, and such provision is implemented in accordance with the Organic Law the Local Government Act (Chapter 57), as in force from time to time, continues to apply in respect of such government in the province.
+(2) An Organic Law shall make provision for the respective powers of the National Government and of Provincial Governments concerning Local-level Governments.

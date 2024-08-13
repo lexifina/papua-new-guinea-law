@@ -1,0 +1,2 @@
+# 187G. GRADATIONS OF PROVINCIAL GOVERNMENTS AND LOCAL-LEVEL GOVERNMENTS.
+Nothing in any law is inconsistent with this Part so far as it provides for the full status, powers or functions of Provincial Governments and Local-level Governments to be acquired by a Provincial Government and a Local-level Government in stages, or provides for a gradation of Provincial Governments and Local-level Governments or provides for Interim Provincial Governments.

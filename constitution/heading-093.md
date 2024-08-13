@@ -1,1 +1,1 @@
-# Subdivision 2. - Code of Conduct, etc., and Leadership Code..
+# Subdivision B. - Code of Conduct, etc., and Leadership Code.

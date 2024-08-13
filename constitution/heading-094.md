@@ -1,1 +1,1 @@
-# Subdivision 3. - Rights and Freedoms..
+# Subdivision C. - Rights and Freedoms.

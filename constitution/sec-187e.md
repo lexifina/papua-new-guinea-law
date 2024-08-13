@@ -1,0 +1,9 @@
+# 187E. SUSPENSION OF PROVINCIAL GOVERNMENTS AND LOCAL-LEVEL GOVERNMENTS.
+(1) Where a Provincial Government or a Local-level Government undermines or attempts to undermine the authority of the National Parliament or the national unity, the National Executive Council may provisionally suspend the Provincial Government or the Local-level Government concerned subject to confirmation by an absolute majority vote of the Parliament.
+(2) An Organic Law may make provision for and in respect of the procedures to be followed in the exercise of the powers under Subsection (1).
+(3) An Organic Law may make provision for further defining any matter referred to in Subsection (1).
+(4) The National Executive Council may suspend a Provincial Government or a Local-level Government that cannot carry out its functions effectively because of a war or a national emergency declared under Part X (emergency powers) affecting the province, local-level government area or the whole of the country.
+(5) While a Provincial Government or a Local-level Government is suspended, its powers and functions are vested in and shall be exercised by or on behalf of the National Executive Council, in accordance with an Organic Law.
+(6) Where a Provincial Government or a Local-level Government is suspended -
+(a) in the case of a suspension under Subsection (4), the Minister responsible for provincial government and local-level government matters, shall, as soon as practicable and in any event not later than the first meeting of the Parliament after the suspension, table in the Parliament a report on the suspension, the reasons for it and the circumstances of it; and
+(b) at each meeting of the Parliament during the suspension, the Minister responsible for provincial government and local-level government matters shall report to the Parliament on the measures taken to re-establish the Provincial Government or the Local-level Government, as the case may be.

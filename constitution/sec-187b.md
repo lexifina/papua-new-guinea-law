@@ -1,0 +1,2 @@
+# 187B. GRANT OF PROVINCIAL GOVERNMENT AND LOCAL-LEVEL GOVERNMENT.
+An Organic Law shall provide for, or make provision in respect of, the form and the manner of establishment of the Provincial Governments and the Local-level Governments.

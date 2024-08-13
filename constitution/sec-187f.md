@@ -1,0 +1,7 @@
+# 187F. RE-ESTABLISHMENT OF PROVINCIAL GOVERNMENTS AND LOCAL-LEVEL GOVERNMENTS.
+(1) Subject to Subsections (2) and (3), if a Provincial Government or a Local-level Government is suspended, arrangements shall be made to re-establish it within nine months from the effective date of suspension.
+(2) Subject to Subsections (3) and (4), where -
+(a) a Provincial Government or a Local-level Government is suspended under Section 187E(4) (suspension of Provincial Governments and Local-level Governments) as a result of a declaration of a national emergency under Section 228 (declaration of national emergency); and
+(b) the declaration is extended under Section 239(3) (Parliamentary control), the period of nine months referred to in Subsection (1) runs from the end of the meeting (or if there are more such extensions than one the last meeting) of the Parliament at which the declaration is so extended.
+(3) A period of nine months referred to in the preceding provisions of this section may be extended by periods, each not exceeding six months, by the Parliament by a simple majority vote.
+(4) Subject to Subsection (3), where a Provincial Government or a Local-level Government is suspended under Section 187E(4) (suspension of Provincial Governments and Local-level Governments) the period of suspension, unless earlier terminated, ends at the end of nine months after the end of the war or national emergency concerned.

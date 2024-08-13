@@ -1,1 +1,1 @@
-# Division 6. - Intergovernment Relations and Review.
+# Division 6. - Intergovernmental Relations and Review.
