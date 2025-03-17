@@ -7,6 +7,7 @@ PREAMBLE.
 Adoption of Constitution.
 WE, THE PEOPLE OF PAPUA NEW GUINEA -
 . united in one nation;
+acknowledge and declare God the Father, Jesus Christ, the Son, and the Holy Spirit, as our Creator and the Sustainer of the entire universe and the source of our Powers and Authorities, delegated to the people and all persons within the geographical jurisdiction of Papua New Guinea;
 . pay homage to the memory of our ancestors - the source of our strength and origin of our combined heritage;
 . acknowledge the worthy customs and traditional wisdoms of our people - which have come down to us from generation to generation;
 . pledge ourselves to guard and pass on to those who come after us our noble traditions and the Christian principles that are ours now.
@@ -56,12 +57,12 @@ WE ACCORDINGLY CALL FOR -
 (1) wise use to be made for our natural resources and the environment in and on the land or seabed, in the sea, under the land, and in the air, in the interests of our development and in trust for future generations; and
 (2) the conservation and replenishment, for the benefit of ourselves and posterity, of the environment and its sacred, scenic, and historical qualities; and
 (3) all necessary steps to be taken to give adequate protection to our valued birds, animals, fish, insects, plants and trees. 5. PAPUA NEW GUINEAN WAYS.
-We declare our fifth goal to be to achieve development primarily through the use of Papua New Guinean forms of social, political and economic organization.
+We declare our fifth goal to be to achieve development primarily through the use of Papua New Guinean forms of Christian Principles, social, political and economic organizations.
 WE ACCORDINGLY CALL FOR -
 (1) a fundamental re-orientation of our attitudes and the institutions of government, commerce, education and religion towards Papua New Guinean forms of participation, consultation, and consensus, and a continuous renewal of the responsiveness of these institutions to the needs and attitudes of the People; and
 (2) particular emphasis in our economic development to be placed on small-scale artisan, service and business activity; and
 (3) recognition that the cultural, commercial and ethnic diversity of our people is a positive strength, and for the fostering of a respect for, and appreciation of, traditional ways of life and culture, including language, in all their richness and variety, as well as for a willingness to apply these ways dynamically and creatively for the tasks of development; and
-(4) traditional villages and communities to remain as viable units of Papua New Guinean society, and for active steps to be taken to improve their cultural, social, economic and ethical quality.
+(4) traditional villages and communities to remain as viable units of Papua New Guinean society, and for active steps to be taken to improve their Christian, cultural, social, economic and ethical quality.
 Basic Rights.
 WE HEREBY ACKNOWLEDGE that, subject to any restrictions imposed by law on non-citizens, all persons in our country are entitled to the fundamental rights and freedoms of the individual, that is to say, the right, whatever their race, tribe, places of origin, political opinion, colour, creed or sex, but subject to respect for the rights and freedoms of others and for the legitimate public interest, to each of the following:-
 (a) life, liberty, security of the person and the protection of the law; and
@@ -79,6 +80,7 @@ WE HEREBY DECLARE that all persons in our country have the following basic oblig
 (e) to work according to their talents in socially useful employment, and if necessary to create for themselves legitimate opportunities for such employment; and
 (f) to respect the rights and freedoms of others, and to co-operate fully with others in the interests of interdependence and solidarity; and
 (g) to contribute, as required by law, according to their means to the revenues required for the advancement of the Nation and the purposes of Papua New Guinea; and
+(ga) to respect, observe and protection Christian Principles;
 (h) in the case of parents, to support, assist and educate their children (whether born in or out of wedlock), and in particular to give them a true understanding of their basic rights and obligations and of the National Goals and Directive Principles; and
 (i) in the case of the children, to respect their parents.
 IN ADDITION, WE HEREBY DECLARE that all citizens have an obligation to themselves and their descendants, to each other and to the Nation to use profits from economic activities in the advancement of our country and our people, and that the law may impose a similar obligation on non-citizens carrying on economic activities in or from our country.

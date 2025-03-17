@@ -1,6 +1,6 @@
 # Constitution of the Independent State of Papua New Guinea
 
-Constitution · 3 versions, from 2009-10-09 (latest in force: 2025-03-17) · <https://www.paclii.org/pg/legis/consol_act/cotisopng534.pdf>
+Constitution · 4 versions, from 2009-10-09 (latest in force: 2025-03-17) · <https://www.paclii.org/pg/legis/consol_act/cotisopng534.pdf>
 
 The text in force from 2025-03-17. The versions from 2024 come from the consolidation "Constitution of the Independent
 State of Papua New Guinea As at 16 May 2025" published by the Pacific Islands Legal Information Institute (PacLII).
@@ -12,6 +12,7 @@ No official consolidation newer than the 2009 reprint can be downloaded. Footnot
 | 2009-10-09 | Office of Legislative Counsel reprint (the version before; Parliament website PDF) |
 | 2024-08-13 | as amended to Constitutional Amendment No. 47 (Court Restructure) Law 2024; also every amendment since the 2009 reprint |
 | 2025-03-17 | Constitutional Amendment No. 48 (Motions of No Confidence) Law 2025: Section 145(5) |
+| 2025-03-17 | Constitutional Amendment No. 49 (Declaration of Papua New Guinea as a Christian Country) Law 2025: Preamble, Sections 1(1) and 3 |
 
 ## Source
 
@@ -161,9 +162,9 @@ Read down "to the extent that" (words kept): sec-012.md, sec-114.md.
 | Subdivision AB. - Papua New Guinea’s Ownership of Hydrocarbons and Minerals and the Consolidation and Commercialisation of Papua New Guinea’s Business. | [heading-111.md](heading-111.md) | 0 |  |
 | Division 1A. - Salaries and Remuneration Commission. | [heading-112.md](heading-112.md) | 0 |  |
 | Division 3. - The Independent Commission Against Corruption. | [heading-113.md](heading-113.md) | 0 |  |
-| 1. THE INDEPENDENT STATE OF PAPUA NEW GUINEA. | [sec-001.md](sec-001.md) | 0 |  |
+| 1. THE INDEPENDENT STATE OF PAPUA NEW GUINEA. | [sec-001.md](sec-001.md) | 1 | 2025-03-17 |
 | 2. THE AREA OF PAPUA NEW GUINEA. | [sec-002.md](sec-002.md) | 0 |  |
-| 3. NATIONAL SYMBOLS. | [sec-003.md](sec-003.md) | 0 |  |
+| 3. NATIONAL SYMBOLS. | [sec-003.md](sec-003.md) | 1 | 2025-03-17 |
 | 4. NATIONAL CAPITAL DISTRICT. | [sec-004.md](sec-004.md) | 0 |  |
 | 5. PROVINCES. | [sec-005.md](sec-005.md) | 0 |  |
 | 6. DECLARATION OF LOYALTY. | [sec-006.md](sec-006.md) | 1 | 2024-08-13 |
@@ -541,7 +542,7 @@ Read down "to the extent that" (words kept): sec-012.md, sec-114.md.
 | 347. ORGANIC LAWS. | [sec-347.md](sec-347.md) | 0 |  |
 | 348. TRANSITIONAL PROVISIONS. | [sec-348.md](sec-348.md) | 0 |  |
 | 349. CONSTITUTIONAL REGULATIONS. | [sec-349.md](sec-349.md) | 1 | 2024-08-13 |
-| Preamble and national goals | [preamble.md](preamble.md) | 1 | 2024-08-13 |
+| Preamble and national goals | [preamble.md](preamble.md) | 2 | 2025-03-17 |
 | SCHEDULE 1 - RULES FOR SHORTENING AND INTERPRETATION OF THE CONSTITUTIONAL LAWS. | [sch-01.md](sch-01.md) | 1 | 2024-08-13 |
 | SCHEDULE 2 | [sch-02.md](sch-02.md) | 1 | 2024-08-13 |
 | SCHEDULE 3 | [sch-03.md](sch-03.md) | 1 | 2024-08-13 |
