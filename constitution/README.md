@@ -1,8 +1,8 @@
 # Constitution of the Independent State of Papua New Guinea
 
-Constitution · 2 versions, from 2009-10-09 (latest in force: 2024-08-13) · <https://www.paclii.org/pg/legis/consol_act/cotisopng534.pdf>
+Constitution · 3 versions, from 2009-10-09 (latest in force: 2025-03-17) · <https://www.paclii.org/pg/legis/consol_act/cotisopng534.pdf>
 
-The text in force from 2024-08-13. The versions from 2024 come from the consolidation "Constitution of the Independent
+The text in force from 2025-03-17. The versions from 2024 come from the consolidation "Constitution of the Independent
 State of Papua New Guinea As at 16 May 2025" published by the Pacific Islands Legal Information Institute (PacLII).
 No official consolidation newer than the 2009 reprint can be downloaded. Footnotes are not reproduced. Rebuild with
 `python tools/constitution/append.py --src DIR` (see its docstring).
@@ -11,6 +11,7 @@ No official consolidation newer than the 2009 reprint can be downloaded. Footnot
 | --- | --- |
 | 2009-10-09 | Office of Legislative Counsel reprint (the version before; Parliament website PDF) |
 | 2024-08-13 | as amended to Constitutional Amendment No. 47 (Court Restructure) Law 2024; also every amendment since the 2009 reprint |
+| 2025-03-17 | Constitutional Amendment No. 48 (Motions of No Confidence) Law 2025: Section 145(5) |
 
 ## Source
 
@@ -305,7 +306,7 @@ Read down "to the extent that" (words kept): sec-012.md, sec-114.md.
 | 142. THE PRIME MINISTER. | [sec-142.md](sec-142.md) | 1 | 2024-08-13 |
 | 143. ACTING PRIME MINISTER. | [sec-143.md](sec-143.md) | 0 |  |
 | 144. OTHER MINISTERS. | [sec-144.md](sec-144.md) | 1 | 2024-08-13 |
-| 145. MOTIONS OF NO CONFIDENCE. | [sec-145.md](sec-145.md) | 0 |  |
+| 145. MOTIONS OF NO CONFIDENCE. | [sec-145.md](sec-145.md) | 1 | 2025-03-17 |
 | 146. RESIGNATION. | [sec-146.md](sec-146.md) | 0 |  |
 | 147. NORMAL TERM OF OFFICE. | [sec-147.md](sec-147.md) | 1 | 2024-08-13 |
 | 148. FUNCTIONS, ETC., OF MINISTERS. | [sec-148.md](sec-148.md) | 0 |  |
