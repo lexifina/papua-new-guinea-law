@@ -2,7 +2,7 @@
 
 No. &f of 2015.
 Oil and Gas (Amendment) Act 2015.
-Certified on:2 3 NOV 2018
+Certified on: 23 NOV 2016
 
 CG Tew GOS
 No.G| of 2015.
