@@ -2,7 +2,7 @@
 
 No. [7 of 2022.
 Goods and Services (Amendment) Act 2022.
-Certified on : 4 g MAY 2022
+Certified on: 16 MAY 2022
 
 a
 SS
