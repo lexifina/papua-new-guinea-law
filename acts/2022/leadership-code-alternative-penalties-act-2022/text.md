@@ -2,7 +2,7 @@
 
 No. || of 2022.
 Leadership Code (Alternative Penalties)(Amendment) Act 2022.
-Certifiedon: 14;
+Certified on: 12 APR 2022
 
 2G)
 No. || of 2022.
