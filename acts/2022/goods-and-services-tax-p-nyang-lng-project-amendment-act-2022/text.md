@@ -2,7 +2,7 @@
 
 No. 26 of 2022.
 Goods and Services Tax (P’nyang LNG Project)(Amendment) Act 2022.
-Certified on : 3 0 mAf 2022
+Certified on: 30 MAY 2022
 
 A EZ
 Tel
