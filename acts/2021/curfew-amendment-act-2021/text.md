@@ -2,7 +2,7 @@
 
 No. [4 of 2021.
 Curfew (Amendment) Act 2021.
-Certified on: 13 JAN 2027
+Certified on: 13 JAN 2022
 
 }
 Sh,
