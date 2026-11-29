@@ -2,7 +2,7 @@
 
 No. (8 of 2022.
 Appropriation (National Parliament 2023) Act 2022.
-Certified on: 19 jan 2023
+Certified on: 12 JAN 2023
 
 “bua New GINS
 ) No. (8 of 2022.
