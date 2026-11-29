@@ -2,7 +2,7 @@
 
 No. ZO of 2021.
 Dangerous Drugs (Amendment) Act 2021.
-Certified on : | # JAN 2022
+Certified on: 13 JAN 2022
 
 Mal...
 “0503 New BE
