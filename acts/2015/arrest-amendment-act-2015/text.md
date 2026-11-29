@@ -2,7 +2,7 @@
 
 No. IF of 2015. |
 Arrest (Amendment) Act 2015.
-Certified on: 0 4 NOV 2013
+Certified on: 4 NOV 2015
 
 Wz vl
 FLATS pT
