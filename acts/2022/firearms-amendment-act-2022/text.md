@@ -2,7 +2,7 @@
 
 No. I& of 2022.
 Firearms (Amendment) Act 2022.
-Certified on : 1 § MAY 2022
+Certified on: 16 MAY 2022
 
 . y VY
 “553 New Bure
