@@ -3,7 +3,7 @@
 . . R1 Ww
 : No. |X of 2025.
 : Land (Amendment) Act 2025. |
-Certifiedon: 200CT 202%
+Certified on: 20 OCT 2025
 x
 
 Bua New GU"
