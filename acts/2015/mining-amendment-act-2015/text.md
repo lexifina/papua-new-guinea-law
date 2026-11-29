@@ -2,7 +2,7 @@
 
 No.58of 2015. |
 Mining (Amendment) Act 2015.
-Certified on: 2 3 NOV 2018
+Certified on: 23 NOV 2016
 
 “a New Gu
 No. 58 of 2015.
