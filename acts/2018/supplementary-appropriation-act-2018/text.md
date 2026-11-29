@@ -2,7 +2,7 @@
 
 No. | 6 of 2018.
 Supplementary (Appropriation) Act 2018.
-Certified on: 1 § JAN 2019
+Certified on: 16 JAN 2019
 
 = Tee
 Ko < “wl
