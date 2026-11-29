@@ -3,7 +3,7 @@
 .
 No. 14 of 2015.
 Judges’ Pensions (Amendment) Act 2015.
-Certified on: 9 § OCT 2015
+Certified on: 26 OCT 2015
 
 00% New GOS©
 No. of 2015.
