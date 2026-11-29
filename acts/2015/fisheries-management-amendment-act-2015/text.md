@@ -4,7 +4,7 @@
 . .
 No. Ty of 2015.
 Fisheries (Management)(Amendment) Act 2015.
-Certified on: £3 NOV 2016
+Certified on: 23 NOV 2016
 
 wl
 TRAE a
