@@ -4,7 +4,7 @@
 SA TE
 | | No. 19 of 2023.
 REE Appropriation (General Public Services Expenditure 2024) Act 2023. Poo
-| Certified on: 18 JAN 2024 |
+| Certified on: 16 JAN 2024 |
 
 A) . Fad =
 “opis New Guie®
