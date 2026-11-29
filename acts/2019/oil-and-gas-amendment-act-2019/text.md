@@ -2,7 +2,7 @@
 
 No. 16 of 2019,
 Oil and Gas (Amendment) Act 2019.
-Certified on : {1,3 FEB 2020
+Certified on: 13 FEB 2020
 
 —r EE be Mp Jaa
 S/S a
