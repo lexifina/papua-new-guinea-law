@@ -2,7 +2,7 @@
 
 No. SE of 2022.
 Supplementary (Appropriation) Act 2022.
-Certifiedon: 4 0CT 2022
+Certified on: 4 OCT 2022
 
 P
 ZT
