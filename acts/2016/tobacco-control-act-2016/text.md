@@ -2,7 +2,7 @@
 
 No.52 of 2016.
 Tobacco Control Act 2016.
-Certifiedon: 2 § JAN 2017
+Certified on: 26 JAN 2017
 
 — eR ame
 a ad
