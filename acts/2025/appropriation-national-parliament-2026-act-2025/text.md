@@ -2,7 +2,7 @@
 
 No. 7 of 2025.
 Appropriation (National Parliament 2026) Act 2025.
-Certifiedon: 2 4 DEC 2028
+Certified on: 24 DEC 2025
 
 “Shia New G we”
 No. TY of 2025.
