@@ -2,7 +2,7 @@
 
 No. 1G of 2015. |
 Oaths, Affirmation and Statutory Declaration (Amendment) Act 2015.
-Certified on: 2 § OCT 2015
+Certified on: 26 OCT 2015
 “
 » B
 
