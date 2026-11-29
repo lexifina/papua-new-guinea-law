@@ -4,7 +4,7 @@
 ’
 | : © No. [¢@ of 2025.
 Survey Co-ordination (Amendment) Act 2025.
-| Certified on : 200CT 2025
+| Certified on: 20 OCT 2025
 \ ) |
 Co —————————————————————————————————————,,
 
