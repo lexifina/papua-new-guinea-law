@@ -2,7 +2,7 @@
 
 No.of 2016.
 Citizenship (Amendment) Act 2016.
-Certifiedon: 22 DEC 2018
+Certified on: 22 DEC 2016
 
 No.4Qof 2016.
 Citizenship (Amendment) Act 2016.
