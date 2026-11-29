@@ -3,7 +3,7 @@
 No. 13 of 2022.
 Income Tax, Dividend (Withholding) Tax and Interest (Withholding) Tax Rates (2023 Budget)
 (Amendment) Act 2022.
-Certified on: 42 JAN 2023
+Certified on: 12 JAN 2023
 
 Sore
 No. /3 of 2022.
