@@ -3,7 +3,7 @@
 : No.[6of 2017.
 R [4 [4 4
 Supplementary Appropriation Act 2017.
-Certified on 9 i NOV 2017
+Certified on: 24 NOV 2017
 h
 
 “pia NewGI®
