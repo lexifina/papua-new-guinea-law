@@ -10,7 +10,7 @@ Ua 17) }
 5 .
 No. 2& of 2013.
 Provincial Health Authorities (Amendment) Act 2013.
-Certified on : i 7 FEB 2014
+Certified on: 17 FEB 2014
 
 [ov
 TEE Endl (Seem
