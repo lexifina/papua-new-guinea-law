@@ -2,7 +2,7 @@
 
 No. Tof 2015.
 Appropriation (National Parliament 2016) Act 2015.
-Certified on : & 0 JAN 2016
+Certified on: 20 JAN 2016
 
 “Sia New GUS
 No. of 2015.
