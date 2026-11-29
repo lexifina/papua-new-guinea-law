@@ -2,7 +2,7 @@
 
 No. & of 2023.
 Intergovernmental Relations (Functions and Funding)(Amendment) Act 2023.
-Certifiedon: (4 § JuL 2023
+Certified on: 10 JUL 2023
 
 To RAAT
 mili
