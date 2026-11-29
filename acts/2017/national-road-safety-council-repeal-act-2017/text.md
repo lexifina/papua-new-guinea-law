@@ -3,7 +3,7 @@
 &
 No.9 of 2017.
 National Road Safety Council (Repeal) Act 2017.
-Certified on : 1 § APR 7047
+Certified on: 13 APR 2017
 
 J ’ ! | © )
 < \JEI
