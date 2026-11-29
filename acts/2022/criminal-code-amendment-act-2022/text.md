@@ -2,7 +2,7 @@
 
 No. |O of 2022.
 Criminal Code (Amendment) Act 2022.
-Certified on: 12 APR 2027
+Certified on: 12 APR 2022
 
 | FY
 fore =
