@@ -4,7 +4,7 @@
 , .
 No. 2.t of 2018.
 : Income Tax (2019 Budget)(Améndment) Act 2018.
-| Certified on : 3 0 JAN 2018
+| Certified on: 30 JAN 2019
 | N .
 
 ro
