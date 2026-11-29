@@ -2,7 +2,7 @@
 
 No. “+9 of 2022.
 Rubber Industry Development Act 2022.
-Certified on :
+Certified on: 12 SEP 2022
 
 Pr ¢ RARE TIREE
 ug Raa
