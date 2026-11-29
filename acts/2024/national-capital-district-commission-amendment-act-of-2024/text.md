@@ -2,7 +2,7 @@
 
 No. 15 of 2024.
 National Capital District Commission (Amendment) Act 2024.
-Certifiedon: 2 3 DEC 202%
+Certified on: 23 DEC 2024
 
 m
 ed Ue
