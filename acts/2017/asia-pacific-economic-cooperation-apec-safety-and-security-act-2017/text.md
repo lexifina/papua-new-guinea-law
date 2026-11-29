@@ -3,7 +3,7 @@
 &
 | No. L of 2017.
 Asia Pacific Economic Cooperation (APEC) Safety and Security Act 2017,
-Certified on: 15 APR 2031
+Certified on: 13 APR 2017
 
 Sb
 FENG ff
