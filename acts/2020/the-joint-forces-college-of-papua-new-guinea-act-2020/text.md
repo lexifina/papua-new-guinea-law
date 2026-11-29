@@ -2,7 +2,7 @@
 
 No. / Z of 2020.
 The Joint Forces College of Papua New Guinea Act 2020.
-Certified on: g 2 NOV 2020
+Certified on: 2 NOV 2020
 
 BRE 8
 No. [F of 2020.
