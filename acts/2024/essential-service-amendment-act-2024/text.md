@@ -3,7 +3,7 @@
 . .
 No. % of 2024.
 oo Essential Services (Amendment) Act 2024. \d
-Certified on: 15 JUL 202%
+Certified on: 15 JUL 2024
 
 c
 Lv
