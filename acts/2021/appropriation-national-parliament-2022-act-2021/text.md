@@ -2,7 +2,7 @@
 
 No. 24 of 2021.
 Appropriation (National Parliament 2022) Act 2021.
-Certified on : 1 FEB 2022
+Certified on: 7 FEB 2022
 
 ; “Obi New Gui®
 No. 2% of 2021.
