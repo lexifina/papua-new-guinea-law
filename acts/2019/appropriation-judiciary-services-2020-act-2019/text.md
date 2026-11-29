@@ -5,7 +5,7 @@ Fy ] o
 [
 No. 20 of 2019.
 Appropriation (Judiciary Services 2020) Act 2819. N
-Certified on : (577 any 2028
+Certified on: 7 MAY 2020
 | 07 MAY 2079
 
 a
