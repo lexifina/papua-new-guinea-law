@@ -2,7 +2,7 @@
 
 No. 400f 2015. ° |
 “Search (Amendment) Act 2015.
-Certifiedon: 9g JAN 2016 B
+Certified on: 20 JAN 2016
 
 Pug New Gos”
 No. of 2015.
