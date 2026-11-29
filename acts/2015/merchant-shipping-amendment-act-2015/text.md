@@ -2,7 +2,7 @@
 
 No.OT of 2015.
 Merchant Shipping (Amendment) Act 2015,
-Certified on: 7 3 NOV 2016
+Certified on: 23 NOV 2016
 
 “UF New GO
 No.5 Tof 2015.
