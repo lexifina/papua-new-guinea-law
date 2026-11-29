@@ -4,7 +4,7 @@ RE) & } h :
 '
 No. 14 of 2023.
 Public Private Partnership (Amendment) Act 2023.
-Certifiedon: 26 0CT 2023
+Certified on: 26 OCT 2023
 h
 
 2
