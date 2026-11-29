@@ -2,7 +2,7 @@
 
 IN No.AC of 2015.
 Regulatory Statutory Authorities (Appointment to Certain Offices)(Amendment) Act 2015. :
-Certified on: § 2 AUG 2015
+Certified on: 12 AUG 2015
 
 < Gees IIPS,
 uz Slr
