@@ -3,7 +3,7 @@
 . : Ce .
 No. /# of 2018.
 Appropriation (National Parliament 2019) Act 2018.
-Certified on: 3 § JAN 2019
+Certified on: 30 JAN 2019
 
 “Oba New GUS
 No. /# of 2018.
