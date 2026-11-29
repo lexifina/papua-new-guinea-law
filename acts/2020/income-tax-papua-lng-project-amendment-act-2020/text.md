@@ -3,7 +3,7 @@
 SE Er en nC ne BT eT
 oo | No. 23 of = 2020. -
 Income Tax (Papua LNG Project)(Amendment) Act 2020. :
-| | Certifiedon: 17 Nov 2020
+| | Certified on: 17 NOV 2020
 
 ' o . a
 “Ua New Go
