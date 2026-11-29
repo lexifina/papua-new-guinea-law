@@ -3,7 +3,7 @@
 No.9 of 2016.
 Inter-Governmental Relations (Functions and F, unding)(2017 Budget)
 (Amendment) Act 2016.
-Certified on: 22 DEC 201
+Certified on: 22 DEC 2016
 
 No.H4 of 2016.
 Inter-Governmental Relations (Functions and F unding)(2017 Budget)
