@@ -3,7 +3,7 @@
 . No. |} of 2024.
 : Income Tax, Dividend (Withholding) Tax and Interest (Withholding) Tax Rates (2025 :
 Budget)(Amendment) Act 2024.
-Certifiedon : 4 3 DEC 2024
+Certified on: 13 DEC 2024
 
 “055 New Go”
 No. y of 2024.
