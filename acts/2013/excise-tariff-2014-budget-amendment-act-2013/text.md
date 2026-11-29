@@ -11,7 +11,7 @@ Eh
 : —
 | No. 18 of 2013.
 Excise Tariff (2014 Budget)(Amendment) Act 2013.
-Certified on: 4 FEB 20%
+Certified on: 4 FEB 2014
 PN
 
 I SY)
