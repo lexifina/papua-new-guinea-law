@@ -2,7 +2,7 @@
 
 a No. [| of 2024.
 Appropriation (General Public Services Expenditure 2025) Act 2024.
-Certified on : 1 3 DEC 202%
+Certified on: 13 DEC 2024
 
 “S558 Now Gur
 No. || of 2024.
