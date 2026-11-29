@@ -5,7 +5,7 @@
 ’ )
 No. 1S of 2023.
 Supplementary (Appropriation) Act 2023.
-Certifiedon: 286 0CT 2023
+Certified on: 26 OCT 2023
 = \,
 
 hg N
