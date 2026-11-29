@@ -3,7 +3,7 @@
 &
 No. fl of 2017.
 Road Traffic (Amendment) Act 2017.
-Certified on: 4 « app 2017
+Certified on: 13 APR 2017
 
 &
 2!
