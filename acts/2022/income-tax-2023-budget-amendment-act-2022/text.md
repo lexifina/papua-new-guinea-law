@@ -2,7 +2,7 @@
 
 No. [L of 2022.
 Income Tax (2023 Budget)(Amendment) Act 2022.
-Certifiedon: 12 jan 2023
+Certified on: 12 JAN 2023
 
 I Radi...
 “ob New Gre
