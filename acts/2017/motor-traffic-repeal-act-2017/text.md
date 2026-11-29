@@ -3,7 +3,7 @@
 | &
 No. of 2017.
 Motor Traffic (Repeal) Act 2017.
-Certified on: 1 5 APK 2017
+Certified on: 13 APR 2017
 
 oo NE
 [Ze
