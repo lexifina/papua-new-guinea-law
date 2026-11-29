@@ -8,7 +8,7 @@ v PARL
 oN
 No.24 of 2013.
 Inclusive Education for National Development for Community Education (Repeal) Act 2013,
-Certified on: 1 H FEB 2014
+Certified on: 17 FEB 2014
 
 ~
 
