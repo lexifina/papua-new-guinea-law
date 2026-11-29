@@ -3,7 +3,7 @@
 r
 No. Sof 2023.
 Special Economic Zones Authority (Amendment) Act 2023.
-Certifiedon: 29m
+Certified on: 29 MAY 2023
 
 > Ek BS es 7 - ) R
 No: & of 2023.
