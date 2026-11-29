@@ -2,7 +2,7 @@
 
 No. 3S of 2021.
 Oil and Gas (P’nyang LNG Project)(Amendment) Act 2021.
-Certifiedon: 21FEB wil
+Certified on: 21 FEB 2022
 
 KE)
 No. Z¢—of 2021.
