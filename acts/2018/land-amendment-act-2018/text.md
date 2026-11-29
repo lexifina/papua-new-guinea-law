@@ -3,7 +3,7 @@
 : . ®
 No. /O of 2018. |
 Land (Amendment) Act 2018. :
-~ Certifiedon: 17 0CT 2018 Co
+~ Certified on: 17 OCT 2018
 \ |
 ’
 
