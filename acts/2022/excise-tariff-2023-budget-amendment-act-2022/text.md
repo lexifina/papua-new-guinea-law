@@ -2,7 +2,7 @@
 
 No. Tl of 2022.
 Excise Tariff (2023 Budget)(Amendment) Act 2022.
-Certified on : IAN
+Certified on: 12 JAN 2023
 JAN
 
 “ohia New GUS
