@@ -2,7 +2,7 @@
 
 | No.5Qof 2015.
 Interpretation (Amendment) Act 2015. |
-Certified on: 23 Nov 2016
+Certified on: 23 NOV 2016
 
 “a New GW
 ~
