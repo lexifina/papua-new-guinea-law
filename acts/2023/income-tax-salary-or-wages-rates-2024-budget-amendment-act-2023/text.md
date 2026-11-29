@@ -12,7 +12,7 @@
 
 No. 2.8 of 2023.
 Income Tax (Salary or Wages Tax)(Rates)(2024 Budget)(Amendment) Act 2023.
-| Certified on : 16 JAN 2074
+| Certified on: 16 JAN 2024
 A
 
 &@ -
