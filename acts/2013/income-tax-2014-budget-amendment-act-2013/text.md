@@ -3,7 +3,7 @@
 a
 No. 1Q of 2013.
 Income Tax (2014 Budget) (Amendment) Act 2013.
-Certified on: § & FFR 20%
+Certified on: 4 FEB 2014
 rm
 Ny
 
