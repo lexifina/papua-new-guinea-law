@@ -89,7 +89,7 @@ Each commit is dated at noon, Pacific/Port_Moresby, and carries its day in its `
 
 See [`LICENSE`](LICENSE). The Parliament's page carries no licence statement, and the text is reproduced as an official publication of the Parliament, with attribution to it; the arrangement of this repository, its tables, commit messages and tools are Lexifina's, dedicated to the public domain under CC0 1.0; LICENSE lists each further source's own terms.
 
-No model wrote, translated or corrected legal text, and no model runs at build time; the scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No model wrote, translated or corrected legal text, and no model runs at build time; the scripts that read the sources and build this repository were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
